@@ -1,0 +1,42 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.extensionActivationMode": "always",
+  "cmake.configureOnOpen": false,
+  "cmake.configureOnEdit": false,
+  "cmake.automaticReconfigure": false,
+  "cmake.autoSelectActiveFolder": false,
+  "cmake.options.advanced": {
+    "build": {
+      "statusBarVisibility": "inherit",
+      "inheritDefault": "hidden"
+    },
+    "launch": {
+      "statusBarVisibility": "inherit",
+      "inheritDefault": "hidden"
+    },
+    "debug": {
+      "statusBarVisibility": "inherit",
+      "inheritDefault": "hidden"
+    }
+  },
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.port": "COM6",
+  "idf.currentSetup": "C:\\esp\\v5.5.6\\esp-idf",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3",
+    "HUB75_LIB_PATH": "C:\\esp\\libs\\HUB75_DMA",
+    "GFX_LITE_PATH": "C:\\esp\\libs\\GFX_Lite",
+    "ADAFRUIT_GFX_PATH": "C:\\esp\\libs\\Adafruit_GFX",
+    "ADAFRUIT_BUSIO_PATH": "C:\\esp\\libs\\Adafruit_BusIO",
+    "ANIMATED_GIF_PATH": "C:\\esp\\libs\\AnimatedGIF"
+  },
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\esp\\Projects\\MyPanel\\build"
+  ],
+  "idf.flashType": "JTAG"
+}
